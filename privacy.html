@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy – Vibe Studio YT Automation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Privacy policy</h1>
+<p><em>Last updated: 21 December 2026</em></p>
+<p>Vibe Studio YT Automation ("the app") is a personal tool run by the owner of the Vibe Studio YouTube channel for their own account only.</p>
+
+<h2>What the app accesses</h2>
+<ul>
+<li><strong>Google Drive</strong> (<code>drive</code> scope): reads the owner's <code>YT_AutoQueue</code> folder, downloads the video and its <code>info.txt</code>, writes a small upload record, and moves the folder to <code>YT_Done</code> after upload. It does not open other files.</li>
+<li><strong>YouTube</strong> (<code>youtube.upload</code>, <code>youtube.readonly</code>): uploads videos to the owner's channel, confirms the channel name, and reads public data (trending videos and search results in Sri Lanka) to choose keywords.</li>
+</ul>
+
+<h2>How data is used and stored</h2>
+<p>Data is used only to upload the owner's videos. Videos are downloaded temporarily to the build machine and deleted when the run ends. Credentials are kept as encrypted GitHub Actions secrets. Nothing is sold or shared with third parties, and nothing is used for advertising.</p>
+<p>If the optional Gemini integration is turned on, the video's topic and key points from <code>info.txt</code> and the public keyword list are sent to Google's Gemini API to write the title, description and tags.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. It also follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Revoking access</h2>
+<p>Access can be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Contact</h2>
+<p>dilshan1dilip@gmail.com</p>
+<footer><a href="index.html">Home</a></footer>
+</body></html>
